@@ -1,0 +1,12 @@
+[project]
+name = "jev-core"
+version = "0.1.0"
+description = "Общий клиент TypeSafe Jev (System One): запросы, подготовка картинок, ключ и прокси, проверка ключа"
+requires-python = ">=3.10"
+dependencies = ["requests", "pillow"]
+
+[tool.setuptools]
+packages = ["jev_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
